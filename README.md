@@ -2,6 +2,25 @@
 
 A complete Content Management System for schools built with Laravel 11.x, featuring **admin-editable templates**, **smart template import with auto-translation**, dynamic theming, and a comprehensive admin dashboard. Transform your school's web presence with a fully customizable, CMS-first approach.
 
+Repository: https://github.com/0xyz-exe/sekolah
+
+## Screenshots
+
+### School Public Homepage & Dynamic Themes
+![School homepage](docs/screenshots/01_homepage.png)
+
+### School Admin CMS Dashboard
+![Admin dashboard](docs/screenshots/02_admin_dashboard.png)
+
+### Smart Template Import & Translation Engine
+![Template import](docs/screenshots/03_template_import.png)
+
+### Academic Management & Announcements
+![Academic management](docs/screenshots/04_academic_announcements.png)
+
+### Administrative Authentication
+![Authentication](docs/screenshots/05_login.png)
+
 ![Laravel](https://img.shields.io/badge/Laravel-11.x-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-8.2+-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.x-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
