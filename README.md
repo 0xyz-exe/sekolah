@@ -26,6 +26,12 @@ Repository: https://github.com/0xyz-exe/sekolah
 | Feature | Screenshot |
 |---|---|
 | News and articles | ![News and articles](docs/screenshots/06_posts.png) |
+| Live posts management (desktop browser capture) | ![Posts management](docs/screenshots/28_posts_management.png) |
+| Live pages management (desktop browser capture) | ![Pages management](docs/screenshots/29_pages_management.png) |
+| Live theme manager (desktop browser capture) | ![Theme manager](docs/screenshots/26_theme_manager.png) |
+| Live visual template builder (desktop browser capture) | ![Visual template builder](docs/screenshots/27_visual_template_builder.png) |
+| Live menu management (desktop browser capture) | ![Menu management](docs/screenshots/30_menu_management.png) |
+| Mobile homepage (390 × 844 viewport) | ![School CMS mobile homepage](docs/screenshots/31_mobile_homepage.png) |
 | Pages | ![Page management](docs/screenshots/07_pages.png) |
 | Events and calendar | ![Events and calendar](docs/screenshots/08_events.png) |
 | Gallery | ![Gallery management](docs/screenshots/09_galleries.png) |
