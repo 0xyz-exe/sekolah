@@ -15,11 +15,38 @@ Repository: https://github.com/0xyz-exe/sekolah
 ### Template ZIP Import
 ![Template ZIP import form and supported package structure](docs/screenshots/03_template_import.png)
 
-### Academic Events
-![School CMS academic events and activities](docs/screenshots/04_academic_announcements.png)
+### Events and Activities
+![School CMS events and activities](docs/screenshots/04_academic_announcements.png)
 
 ### Administrator Login
 ![School CMS administrator login form](docs/screenshots/05_login.png)
+
+### Administration Features
+
+| Feature | Screenshot |
+|---|---|
+| News and articles | ![News and articles](docs/screenshots/06_posts.png) |
+| Pages | ![Page management](docs/screenshots/07_pages.png) |
+| Events and calendar | ![Events and calendar](docs/screenshots/08_events.png) |
+| Gallery | ![Gallery management](docs/screenshots/09_galleries.png) |
+| PPDB settings | ![PPDB settings](docs/screenshots/10_ppdb.png) |
+| Registration costs | ![Registration cost management](docs/screenshots/11_ppdb_costs.png) |
+| Facilities | ![Facilities](docs/screenshots/12_facilities.png) |
+| Programs | ![Featured programs](docs/screenshots/13_programs.png) |
+| Achievements | ![Achievements](docs/screenshots/14_achievements.png) |
+| Testimonials | ![Testimonials](docs/screenshots/15_testimonials.png) |
+| Template gallery | ![Template gallery](docs/screenshots/16_template_gallery.png) |
+| Smart import | ![Smart template import](docs/screenshots/17_smart_import.png) |
+| My templates | ![My templates](docs/screenshots/18_my_templates.png) |
+| HTML validator | ![HTML validator](docs/screenshots/19_html_validator.png) |
+| Legacy templates | ![Legacy templates](docs/screenshots/20_legacy_templates.png) |
+| Template assignments | ![Template assignments](docs/screenshots/21_template_assignments.png) |
+| Theme settings | ![Theme settings](docs/screenshots/22_theme_settings.png) |
+| Menu management | ![Menu management](docs/screenshots/23_menu_management.png) |
+| Site settings | ![Site settings](docs/screenshots/24_settings.png) |
+| Inbox messages | ![Inbox messages](docs/screenshots/25_messages.png) |
+
+Note: the news and page management views exposed broken named-route references during capture; their preview links were corrected to use the existing public URL pattern. Several modules show the app's current empty states rather than sample records.
 
 ![Laravel](https://img.shields.io/badge/Laravel-11.x-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-8.2+-777BB4?style=for-the-badge&logo=php&logoColor=white)

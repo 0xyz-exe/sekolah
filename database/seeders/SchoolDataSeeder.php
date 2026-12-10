@@ -23,6 +23,9 @@ class SchoolDataSeeder extends Seeder
             'name' => 'Admin Sekolah',
             'email' => 'admin@sekolah.local',
             'password' => Hash::make('password'),
+            'role' => 'admin',
+            'is_admin' => true,
+            'email_verified_at' => now(),
         ]);
 
         // Create categories

@@ -63,7 +63,7 @@
                     <td class="px-6 py-4 whitespace-nowrap">
                         <div class="text-sm text-gray-900">{{ $page->slug }}</div>
                         <div class="text-sm text-gray-500">
-                            <a href="{{ route('pages.show', $page->slug) }}" target="_blank" class="text-blue-600 hover:text-blue-900">
+                            <a href="{{ url($page->slug) }}" target="_blank" class="text-blue-600 hover:text-blue-900">
                                 Lihat Halaman
                             </a>
                         </div>

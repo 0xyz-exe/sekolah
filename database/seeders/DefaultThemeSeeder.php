@@ -24,35 +24,35 @@ class DefaultThemeSeeder extends Seeder
         Setting::set('site_logo', '/images/logosekolah.png');
         Setting::set('site_favicon', '/favicon.ico');
 
-        Setting::set('contact_info', [
+        Setting::set('contact_info', json_encode([
             'address' => 'Jl. Pendidikan No. 123, Jakarta Pusat 10430',
             'phone' => '(021) 123-4567',
             'email' => 'info@sma1contoh.sch.id'
-        ]);
+        ]));
 
-        Setting::set('social_links', [
+        Setting::set('social_links', json_encode([
             'facebook' => 'https://facebook.com/sma1contoh',
             'instagram' => 'https://instagram.com/sma1contoh',
             'youtube' => 'https://youtube.com/@sma1contoh'
-        ]);
+        ]));
 
-        Setting::set('theme_colors', [
+        Setting::set('theme_colors', json_encode([
             'primary' => '#1e40af',
             'secondary' => '#64748b',
             'accent' => '#f59e0b',
             'success' => '#10b981',
             'warning' => '#f59e0b',
             'error' => '#ef4444',
-        ]);
+        ]));
 
-        Setting::set('typography', [
+        Setting::set('typography', json_encode([
             'font_family' => 'Inter, system-ui, sans-serif',
             'font_size_base' => '16px',
             'line_height_base' => '1.6',
             'font_weight_normal' => '400',
             'font_weight_semibold' => '600',
             'font_weight_bold' => '700',
-        ]);
+        ]));
 
         // Create Primary Menu
         $primaryMenu = Menu::create([
