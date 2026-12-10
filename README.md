@@ -6,20 +6,20 @@ Repository: https://github.com/0xyz-exe/sekolah
 
 ## Screenshots
 
-### School Public Homepage & Dynamic Themes
-![School homepage](docs/screenshots/01_homepage.png)
+### Public Homepage
+![School CMS public homepage](docs/screenshots/01_homepage.png)
 
-### School Admin CMS Dashboard
-![Admin dashboard](docs/screenshots/02_admin_dashboard.png)
+### Admin Dashboard
+![School CMS administration dashboard with sample content](docs/screenshots/02_admin_dashboard.png)
 
-### Smart Template Import & Translation Engine
-![Template import](docs/screenshots/03_template_import.png)
+### Template ZIP Import
+![Template ZIP import form and supported package structure](docs/screenshots/03_template_import.png)
 
-### Academic Management & Announcements
-![Academic management](docs/screenshots/04_academic_announcements.png)
+### Academic Events
+![School CMS academic events and activities](docs/screenshots/04_academic_announcements.png)
 
-### Administrative Authentication
-![Authentication](docs/screenshots/05_login.png)
+### Administrator Login
+![School CMS administrator login form](docs/screenshots/05_login.png)
 
 ![Laravel](https://img.shields.io/badge/Laravel-11.x-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-8.2+-777BB4?style=for-the-badge&logo=php&logoColor=white)
