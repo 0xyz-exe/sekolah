@@ -1,0 +1,45 @@
+name: Laravel CI
+
+on:
+  pull_request:
+  push:
+    branches: [main, fix/auth-routes-and-layout]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: mbstring, sqlite3, pdo_sqlite, fileinfo
+          coverage: none
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+      - name: Prepare environment
+        run: cp .env.example .env
+      - name: Install PHP dependencies
+        run: composer install --no-interaction --prefer-dist --no-progress
+      - name: Generate application key
+        run: php artisan key:generate --force
+      - name: Install frontend dependencies
+        run: npm ci
+      - name: Build CSS and page builder
+        run: |
+          npm run build
+          npm run build:builder
+      - name: Run feature tests
+        env:
+          DB_CONNECTION: sqlite
+          DB_DATABASE: ':memory:'
+        run: php artisan test --compact
+      - name: Validate Blade views
+        run: php artisan view:cache
+      - name: Check whitespace errors
+        run: git diff --check

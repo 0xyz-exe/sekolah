@@ -6,28 +6,42 @@ Repository: https://github.com/0xyz-exe/sekolah
 
 ## Screenshots
 
-### Public Homepage
-![School CMS public homepage](docs/screenshots/01_homepage.png)
+### Featured views
 
-### Admin Dashboard
-![School CMS administration dashboard with sample content](docs/screenshots/02_admin_dashboard.png)
+| Public homepage | Admin dashboard | Smart template import |
+|---|---|---|
+| ![Public homepage](docs/screenshots/01_homepage.png) | ![Admin dashboard](docs/screenshots/02_admin_dashboard.png) | ![Smart template import](docs/screenshots/03_template_import.png) |
 
-### Template ZIP Import
-![Template ZIP import form and supported package structure](docs/screenshots/03_template_import.png)
+| Visual template builder | Content management | Mobile homepage |
+|---|---|---|
+| ![Visual template builder](docs/screenshots/27_visual_template_builder.png) | ![Content management](docs/screenshots/28_posts_management.png) | ![Mobile homepage](docs/screenshots/31_mobile_homepage.png) |
 
-### Events and Activities
-![School CMS events and activities](docs/screenshots/04_academic_announcements.png)
+Additional captures show the administrator login, page management, theme manager, and menu management. Screenshots use fictional local demonstration data.
 
-### Administrator Login
-![School CMS administrator login form](docs/screenshots/05_login.png)
+<details>
+<summary>More administration screenshots</summary>
+
+| Feature | Screenshot |
+|---|---|
+| Administrator login | ![Administrator login](docs/screenshots/05_login.png) |
+| Page management | ![Page management](docs/screenshots/29_pages_management.png) |
+| Theme manager | ![Theme manager](docs/screenshots/26_theme_manager.png) |
+| Menu management | ![Menu management](docs/screenshots/30_menu_management.png) |
+
+</details>
+
+<details>
+<summary>Full historical feature gallery</summary>
+
+Additional administration captures from the same local demonstration instance. This section preserves the full feature inventory; the dedicated captures above provide the current representative views.
 
 ### Administration Features
 
 | Feature | Screenshot |
 |---|---|
-| News and articles | ![News and articles](docs/screenshots/06_posts.png) |
-| Pages | ![Page management](docs/screenshots/07_pages.png) |
-| Events and calendar | ![Events and calendar](docs/screenshots/08_events.png) |
+| News and articles | ![News and articles](docs/screenshots/28_posts_management.png) |
+| Pages | ![Page management](docs/screenshots/29_pages_management.png) |
+| Events and calendar | ![Events and calendar](docs/screenshots/04_academic_announcements.png) |
 | Gallery | ![Gallery management](docs/screenshots/09_galleries.png) |
 | PPDB settings | ![PPDB settings](docs/screenshots/10_ppdb.png) |
 | Registration costs | ![Registration cost management](docs/screenshots/11_ppdb_costs.png) |
@@ -57,7 +71,7 @@ Note: the news and page management views exposed broken named-route references d
 
 This isn't just another school website template. It's a **full-featured CMS** with **revolutionary smart import** where **everything is editable** from the admin panel:
 
-- 🤖 **Smart Template Import** - Import any school template from URL with auto-translation (15+ languages supported)
+- 🤖 **Smart Template Import** - Import HTML templates from supported URLs and convert compatible layouts into CMS content
 - � **Auto Language Detection** - Detects template language and translates to Indonesian automatically
 - �🎨 **Admin-Editable Homepage Templates** - Design your homepage layout with drag-and-drop blocks
 - 🎯 **Dynamic Theme System** - Change colors, fonts, and branding from the admin panel
@@ -69,11 +83,10 @@ This isn't just another school website template. It's a **full-featured CMS** wi
 ## 🤖 Smart Import Features
 
 ### 🌐 Universal Template Import
-- **Import from Any URL**: Bootstrap templates, GitHub repos, or any school website
-- **15+ Language Support**: Automatic detection and translation to Indonesian
-- **Smart Conversion**: HTML/CSS → CMS blocks with preserved styling
-- **Instant Activation**: Go live on homepage in seconds
-- **Batch Import**: Import multiple templates at once
+- **Template Import**: Import compatible templates from supported public web sources.
+- **Language Tools**: Source analysis and translation helpers where configured.
+- **Smart Conversion**: Convert recognized HTML structures into CMS blocks; verify unsupported layouts manually.
+- **Import History**: Track imports and resulting template records where available.
 
 ### 🧠 Intelligent Processing
 - **Language Detection**: Advanced analysis supporting major world languages
@@ -162,7 +175,7 @@ Available right from the admin dashboard:
 
 1. **Clone and Setup**
    ```powershell
-   git clone https://github.com/wondrv/sekolah.git
+   git clone https://github.com/0xyz-exe/sekolah.git
    cd sekolah
    composer install
    npm install
@@ -179,14 +192,15 @@ Available right from the admin dashboard:
    # Create SQLite database
    touch database/database.sqlite  # On Windows: type nul > database\database.sqlite
    
-   # Run migrations and seed with CMS data
+   # Run migrations and seed with local demonstration data
    php artisan migrate
-   php artisan db:seed --class=DefaultThemeSeeder
+   php artisan db:seed
    ```
 
 4. **Compile Assets**
    ```powershell
    npm run build
+   npm run build:builder
    ```
 
 5. **Create Storage Link**
@@ -201,10 +215,7 @@ Available right from the admin dashboard:
 
 🎉 Visit `http://localhost:8000` to see your CMS in action!
 
-**Default Admin Access:**
-- URL: `http://localhost:8000/admin/dashboard`
-- Email: `admin@school.local`
-- Password: `password`
+The local sample seeder creates demo accounts with the password `password`. Use only in an isolated development database. Never use seeded accounts in a deployed environment; provision unique administrator credentials and configure email verification before deployment.
 
 ## 🚀 Quick Start with Smart Import
 
