@@ -4,59 +4,6 @@ use App\Http\Controllers\Admin;
 use Illuminate\Support\Facades\Route;
 use Illuminate\Support\Facades\Auth;
 
-// Quick login route for testing
-Route::get('/quick-login', function() {
-    $user = \App\Models\User::where('email', 'admin@school.local')->first();
-    if ($user) {
-        Auth::login($user);
-        return redirect('/admin/dashboard')->with('success', 'Logged in as admin!');
-    }
-    return 'Admin user not found';
-})->name('admin.quick-login');
-
-// Test layout route
-Route::get('/test-layout', function() {
-    return view('test-layout');
-})->name('test.layout');
-
-// Debug layout route
-Route::get('/debug-layout', function() {
-    return view('debug-layout');
-})->name('debug.layout');
-
-// EMERGENCY: reset admin credentials & auto login (remove in production)
-Route::match(['get','post'],'/emergency-reset-admin', function(\Illuminate\Http\Request $request) {
-    if (!app()->isLocal()) {
-        abort(403, 'Not allowed in this environment.');
-    }
-    $email = 'admin@school.local';
-    $password = $request->get('password', 'password');
-    $user = \App\Models\User::firstOrNew(['email' => $email]);
-    $user->name = 'Administrator';
-    $user->role = 'admin';
-    $user->is_admin = true;
-    $user->email_verified_at = now();
-    $user->password = bcrypt($password);
-    $user->save();
-    Auth::login($user);
-    return redirect()->route('admin.dashboard')->with('success', 'Emergency admin reset. Email: '.$email.' Password: '.$password);
-})->name('admin.emergency-reset-admin');
-
-// Debug route to test authentication
-Route::get('/debug-auth', function() {
-    $user = Auth::user();
-    if (!$user) {
-        return 'No user logged in. Please <a href="/admin/login">login first</a>';
-    }
-
-    return [
-        'user' => (array)$user,
-        'isAdmin' => $user->is_admin ?? 'no is_admin field',
-        'role' => $user->role ?? 'no role',
-        'is_admin' => $user->is_admin ?? 'no is_admin field',
-    ];
-})->name('debug.auth');
-
 Route::middleware(['auth', 'verified', 'admin'])->group(function () {
     // Admin Dashboard
     Route::get('/dashboard', [Admin\DashboardController::class, 'index'])->name('admin.dashboard');
