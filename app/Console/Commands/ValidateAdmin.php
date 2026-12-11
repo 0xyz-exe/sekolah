@@ -32,8 +32,7 @@ class ValidateAdmin extends Command
 
         $this->info('🌐 Login URLs:');
         $this->line('  • Admin: http://127.0.0.1:8000/admin/dashboard');
-        $this->line('  • Quick: http://127.0.0.1:8000/admin/quick-login');
-        $this->line('  • Emergency: http://127.0.0.1:8000/admin/emergency-reset-admin');
+        $this->line('  • Login: http://127.0.0.1:8000/admin/login');
 
         return self::SUCCESS;
     }
