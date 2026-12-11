@@ -2,12 +2,7 @@
 
 ## 🔒 Supported Versions
 
-Currently supported versions for security updates:
-
-| Version | Supported          |
-| ------- | ------------------ |
-| 1.x     | :white_check_mark: |
-| < 1.0   | :x:                |
+The main branch is the reviewed baseline; no formal supported-version window is published.
 
 ## 🐛 Reporting a Vulnerability
 
@@ -15,7 +10,7 @@ Currently supported versions for security updates:
 
 ### Reporting Process
 
-1. **Email**: Send details to `security@yourproject.com`
+1. **Private reporting**: Use [GitHub private vulnerability reporting](https://github.com/0xyz-exe/sekolah/security/advisories/new) (if enabled); otherwise request a private contact channel from the maintainer without posting vulnerability details publicly.
 2. **Include**:
    - Description of the vulnerability
    - Steps to reproduce
@@ -25,13 +20,7 @@ Currently supported versions for security updates:
 
 ### What to Expect
 
-- **Initial Response**: Within 48 hours
-- **Status Updates**: Every 3-5 days
-- **Resolution Timeline**: Varies by severity
-  - Critical: 1-7 days
-  - High: 1-2 weeks
-  - Medium: 2-4 weeks
-  - Low: 4-8 weeks
+Coordinate privately with the maintainer. No fixed response or remediation SLA is promised.
 
 ### Disclosure Policy
 
