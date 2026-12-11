@@ -23,7 +23,7 @@
                         <h1 class="text-2xl font-bold text-gray-900">{{ $site_title }}</h1>
                     </div>
                     <nav class="flex space-x-6">
-                        <a href="/admin/quick-login" class="text-sm text-gray-600 hover:text-gray-900 transition-colors">
+                        <a href="/admin/login" class="text-sm text-gray-600 hover:text-gray-900 transition-colors">
                             Admin Login
                         </a>
                     </nav>
@@ -111,7 +111,7 @@
                 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
                     <h3 class="text-3xl font-bold text-gray-900 mb-4">Ready to Get Started?</h3>
                     <p class="text-xl text-gray-600 mb-8">Access the admin panel to configure your templates</p>
-                    <a href="/admin/quick-login"
+                    <a href="/admin/login"
                        class="inline-flex items-center px-8 py-3 bg-blue-600 text-white rounded-lg font-medium hover:bg-blue-700 transition-colors">
                         <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 16l-4-4m0 0l4-4m-4 4h14m-5 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h7a3 3 0 013 3v1"/>
