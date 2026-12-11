@@ -38,7 +38,7 @@ jobs:
         env:
           DB_CONNECTION: sqlite
           DB_DATABASE: ':memory:'
-        run: php artisan test --compact
+        run: vendor/bin/phpunit
       - name: Validate Blade views
         run: php artisan view:cache
       - name: Check whitespace errors
