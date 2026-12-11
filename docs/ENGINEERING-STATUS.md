@@ -21,3 +21,11 @@ Reviewed baseline: [`595c0d8c37f3e65f4fb4edf6bc63008743dd9e8f`](https://github.c
 ## Remaining verification
 
 No workflow on reviewed main. [PR #4](https://github.com/0xyz-exe/sekolah/pull/4) and [draft PR #5](https://github.com/0xyz-exe/sekolah/pull/5) are not merged; do not describe their code as main or deployed. README left untouched to avoid overlap with PR #4.
+
+## Phase 3 verification (2026-12-11)
+
+Baseline: `a4b800070eb911e17da40d628625f5a1b952a1ca`.
+
+Removed legacy insecure authentication/debug routes from main and both review branches. [PR #4 CI](https://github.com/0xyz-exe/sekolah/actions/runs/48806432266) and [draft PR #5 CI](https://github.com/0xyz-exe/sekolah/actions/runs/48807020891) succeeded, including regression tests. PR #4 is merge-blocked and PR #5 remains draft; neither is merged. Main has no CI until the workflow is integrated.
+
+A passing audit is not a production-readiness guarantee.
