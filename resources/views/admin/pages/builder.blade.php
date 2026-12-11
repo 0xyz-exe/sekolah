@@ -15,7 +15,7 @@ window.pageBuilderData = {
     blocks: @json($page->content_json ?? []),
     availableBlocks: @json($availableBlocks),
     saveUrl: '{{ route('admin.pages.builder.save', $page) }}',
-    previewUrl: '{{ route('pages.show', $page) }}',
+    previewUrl: '{{ url($page->slug) }}',
     csrfToken: '{{ csrf_token() }}'
 };
 </script>

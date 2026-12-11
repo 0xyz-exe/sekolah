@@ -19312,11 +19312,11 @@
   });
 
   // resources/js/page-builder.tsx
-  var import_react6 = __toESM(require_react());
-  var import_client = __toESM(require_client());
+  var import_react6 = __toESM(require_react(), 1);
+  var import_client = __toESM(require_client(), 1);
 
   // resources/js/components/PageBuilder.tsx
-  var import_react5 = __toESM(require_react());
+  var import_react5 = __toESM(require_react(), 1);
 
   // node_modules/@dnd-kit/core/dist/core.esm.js
   var import_react3 = __toESM(require_react());
